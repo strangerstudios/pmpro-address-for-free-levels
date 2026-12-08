@@ -51,7 +51,7 @@ function pmproaffl_pmpro_checkout_boxes_require_address() {
                 {
                 ?>
                     //change heading
-					jQuery('#pmpro_billing_address_fields h2.pmpro_form_heading').html('<?php esc_html_e( "Address", "pmpro-address-for-free-levels" );?>');               
+					jQuery('#pmpro_billing_address_fields-title, #pmpro_billing_address_fields h2.pmpro_form_heading').html('<?php esc_html_e( "Address", "pmpro-address-for-free-levels" );?>');               
                                <?php
                 }
             ?>
