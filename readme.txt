@@ -11,6 +11,8 @@ Show address fields for free levels also with Paid Memberships Pro
 
 Show address fields for free levels also with Paid Memberships Pro
 
+The address fields are also shown and required on paid checkouts when your gateway doesn't collect a billing address itself (for example, an offsite gateway like PayPal, or Stripe with billing address fields turned off).
+
 == Installation ==
 
 1. Upload the `pmpro-address-for-free-levels` directory to the `/wp-content/plugins/` directory of your site.
