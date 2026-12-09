@@ -3,7 +3,7 @@
 Plugin Name: Paid Memberships Pro - Address For Free Levels Add On
 Plugin URI: https://www.paidmembershipspro.com/add-ons/capture-name-address-free-levels-offsite-gateway/
 Description: Capture name and address at checkout for free levels or when your gateway does not collect a billing address.
-Version: 0.6.4
+Version: 0.6.5
 Author: Paid Memberships Pro
 Author URI: https://www.paidmembershipspro.com/
 Text Domain: pmpro-address-for-free-levels
