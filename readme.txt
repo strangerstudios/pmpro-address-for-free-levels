@@ -5,11 +5,13 @@ Requires at least: 5
 Tested up to: 7.1
 Stable tag: 0.6.4
 
-Show address fields for free levels also with Paid Memberships Pro
+Capture name and address at checkout for free levels or when your gateway does not collect a billing address.
 
 == Description ==
 
-Show address fields for free levels also with Paid Memberships Pro
+Capture name and address at checkout for free levels or when your gateway does not collect a billing address.
+
+The address fields are also shown and required on paid checkouts when your gateway doesn't collect a billing address itself (for example, an offsite gateway like PayPal, or Stripe with billing address fields turned off).
 
 == Installation ==
 
